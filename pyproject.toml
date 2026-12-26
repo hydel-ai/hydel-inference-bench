@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydel-inference-bench"
+version = "0.1.0"
+description = "OpenAI-compatible inference benchmark for latency, throughput, errors and GPU energy across concurrency levels"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Arslan Siddiqui" }, { name = "Hydel" }]
+keywords = ["llm", "inference", "benchmark", "vllm", "openrouter", "openai-compatible", "latency", "throughput"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Benchmark",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+nvml = ["nvidia-ml-py>=12.0"]
+
+[project.urls]
+Homepage = "https://hydel.ai"
+
+[project.scripts]
+hydel-inference-bench = "hydel_inference_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hydel_inference_bench = ["fake_nvidia_smi.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
