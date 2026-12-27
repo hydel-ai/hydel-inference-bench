@@ -33,6 +33,8 @@ pip install hydel-inference-bench
 
 Python 3.10 or newer is required.
 
+The source code is on GitHub at https://github.com/hydel-ai/hydel-inference-bench.
+
 ## Try it without spending anything
 
 ```bash

@@ -30,6 +30,8 @@ nvml = ["nvidia-ml-py>=12.0"]
 
 [project.urls]
 Homepage = "https://hydel.ai"
+Repository = "https://github.com/hydel-ai/hydel-inference-bench"
+Issues = "https://github.com/hydel-ai/hydel-inference-bench/issues"
 
 [project.scripts]
 hydel-inference-bench = "hydel_inference_bench.cli:main"
